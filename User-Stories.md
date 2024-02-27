@@ -36,7 +36,7 @@
 > > > * So that I can easily log out to keep my information secure.
 
 ## **1. Pins**
-### **1. Viewing Songs**
+### **1. Viewing Pins**
 * As a logged-out user, I want to be able to view a selection of the most recent Pins.
 > * When I'm on the /home page:
 > > * I can view recent pins.
