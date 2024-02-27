@@ -64,8 +64,33 @@
 ### **4. Deleting Pins**
 * As a logged-in user, I would like the ability to delete my Pins. This can be achieved by navigating to my user profile page (/:userid) and clicking on a designated "Created" button. This button should redirect me to a page displaying all the Pins I have created, where I can then delete the specific Pin by clicking on the "Delete" option.
 > * When I'm on the /:userId/_created pages:
-> > * I can click "Delete" to make permanent changes to the pin.
-So that I can delete the song if needed.
+> > * I can click the pin thumbnail to redirect to the edit page(/pin/:pinId).
+> > > * I can click "Delete" to make permanent changes to the pin.
 
 
 ## **2. Comments**
+### **1. Viewing a pin's comments**
+* As a logged-in or logged-out, I want to be able to view all of the comments by the pin. 
+> * When I'm on the /pin/:pinId page:
+> > * I can view the ten most recently posted comments(sorted by created_at time).
+
+### **2. Creating Comments**
+* As a logged-in user. I want to be able to post a new comment.
+> * When I'm on the /pin/:pinId page:
+> > * I should be able to click on the "Add a comment" input.
+> > * I can write and submit a new comment on a pin.
+> > * So that I can share my comments.
+
+### **3. Updating Comments**
+* As a logged-in user. I want to be able to edit my comments.
+> * When I'm on the /pin/:pinId page:
+> > * I should be able to click on the "Edit Comment" button.
+> > > * I can click "Edit" to make permanent changes to comments that I have posted.
+> > > > * So that I can fix any errors I make in my comments.  
+
+### **4. Deleting Comments**
+* As a logged-in user. I want to be able to delete my comments.
+> * When I'm on the /pin/:pinId page:
+> > * I should be able to click on the "Delete Comment" button.
+> > > * I can click "Delete" to permanently delete a comment I have posted.
+> > > > * So that when I realize I shouldn't have publicly said something, I can easily remove it.
