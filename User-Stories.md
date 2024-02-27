@@ -66,6 +66,7 @@
 > * When I'm on the /:userId/_created pages:
 > > * I can click the pin thumbnail to redirect to the edit page(/pin/:pinId).
 > > > * I can click "Delete" to make permanent changes to the pin.
+> > > * All the comments are also be deleted by cascade.
 
 
 ## **2. Comments**
